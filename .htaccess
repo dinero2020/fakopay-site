@@ -1,4 +1,4 @@
-# FakoPay static site — Apache (Hostinger and most shared hosts).
+# FakoPay static site - Apache (Hostinger and most shared hosts).
 Options -Indexes
 ErrorDocument 404 /404.html
 
@@ -27,6 +27,10 @@ ErrorDocument 404 /404.html
   ExpiresByType image/png "access plus 30 days"
   ExpiresByType image/x-icon "access plus 30 days"
 </IfModule>
+
+# Declare UTF-8 in the HTTP header too, so link previews never show garbled characters.
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .css .xml .txt .webmanifest
 
 AddType application/manifest+json .webmanifest
 AddType image/webp .webp
