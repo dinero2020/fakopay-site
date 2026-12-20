@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sécurité - FakoPay</title>
+  <meta name="description" content="Comment FakoPay est conçu pour protéger ses clients : vérification d'identité, contrôle des adresses, confirmation du réseau, reçus et contrôles internes.">
+  <!-- Not indexed until the owner says the site is ready: then remove this tag and the X-Robots-Tag header in .htaccess. -->
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://fakopay.com/fr/securite/">
+  <link rel="alternate" hreflang="en" href="https://fakopay.com/security/">
+  <link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/securite/">
+  <link rel="alternate" hreflang="x-default" href="https://fakopay.com/security/">
+  <meta name="theme-color" content="#380626">
+  <meta name="color-scheme" content="light">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="FakoPay">
+  <meta property="og:title" content="Sécurité - FakoPay">
+  <meta property="og:description" content="Comment FakoPay est conçu pour protéger ses clients : vérification d'identité, contrôle des adresses, confirmation du réseau, reçus et contrôles internes.">
+  <meta property="og:url" content="https://fakopay.com/fr/securite/">
+  <meta property="og:image" content="https://fakopay.com/assets/og-image.png">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/site.css?v=3">
+</head>
+<body>
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="site">
+    <div class="wrap bar-row">
+      <a class="logo" href="/fr/" aria-label="Accueil FakoPay"><img src="/assets/fakopay-logo.webp" alt="FakoPay" width="156" height="52"></a>
+      <nav class="main-nav" aria-label="Principal"><ul class=""><li><a href="/fr/comment-ca-marche/">Fonctionnement</a></li><li><a href="/fr/frais/">Frais</a></li><li><a href="/fr/securite/" aria-current="page">Sécurité</a></li><li><a href="/fr/faq/">FAQ</a></li><li><a href="/fr/contact/">Contact</a></li></ul></nav>
+      <nav class="lang" aria-label="Langue"><a href="/security/" hreflang="en" lang="en">EN<span class="sr"> English</span></a><a href="/fr/securite/" hreflang="fr" lang="fr" aria-current="true">FR<span class="sr"> Français</span></a></nav>
+      <details class="menu">
+        <summary>Menu</summary>
+        <nav aria-label="Principal"><ul class=""><li><a href="/fr/comment-ca-marche/">Fonctionnement</a></li><li><a href="/fr/frais/">Frais</a></li><li><a href="/fr/securite/" aria-current="page">Sécurité</a></li><li><a href="/fr/faq/">FAQ</a></li><li><a href="/fr/contact/">Contact</a></li></ul></nav>
+      </details>
+    </div>
+  </header>
+
+  <main id="main">
+
+<section class="page-head wrap">
+  <h1>Sécurité</h1>
+  <p class="lead">Passer des cryptos au Mobile Money laisse peu de place à l'erreur. Ces protections sont intégrées à FakoPay dès le départ.</p>
+</section>
+
+<section class="wrap band" aria-labelledby="you">
+  <h2 id="you">Protéger votre ordre</h2>
+  <div class="grid two">
+    <article class="card"><h3>Vérification d'identité</h3><p>Chaque client effectue une vérification d'identité (pièce d'identité, selfie et détection du vivant) auprès d'un prestataire spécialisé avant d'utiliser la vente ou l'achat instantané. Les prestataires de paiement l'exigent, et cela empêche d'autres personnes d'utiliser votre nom.</p></article>
+    <article class="card"><h3>Contrôle des adresses</h3><p>Une adresse de réception doit correspondre au réseau choisi. Quand le réseau a une somme de contrôle (Ethereum et autres réseaux EVM, Tron, Bitcoin, XRP), elle est vérifiée&nbsp;: une adresse mal saisie est refusée avant tout envoi.</p></article>
+    <article class="card"><h3>Confirmation du réseau</h3><p>Vous confirmez la crypto et le réseau avant chaque ordre, et l'écran de dépôt le rappelle. Un envoi sur un autre réseau peut faire perdre les fonds&nbsp;: nous rendons l'erreur difficile.</p></article>
+    <article class="card"><h3>Confirmation du bénéficiaire</h3><p>Pour une vente, vous confirmez le numéro Mobile Money et le nom du titulaire avant d'envoyer quoi que ce soit.</p></article>
+    <article class="card"><h3>Montants exacts</h3><p>Le montant payé doit correspondre à votre devis. Si un prestataire tente de le modifier, l'ordre est refusé plutôt que facturé différemment.</p></article>
+    <article class="card"><h3>Reçus</h3><p>Chaque ordre terminé a un reçu avec sa référence et une empreinte SHA-256, pour prouver qu'il n'a pas été modifié.</p></article>
+  </div>
+</section>
+
+<section class="wrap band" aria-labelledby="inside">
+  <h2 id="inside">Chez FakoPay</h2>
+  <ul class="ticks">
+    <li>Les changements sensibles, comme une adresse de trésorerie, doivent être approuvés par un second membre du personnel.</li>
+    <li>Les actions du personnel sont inscrites dans un journal d'audit, et les comptes du personnel sont séparés des comptes clients.</li>
+    <li>Chaque événement de paiement n'est traité qu'une fois&nbsp;: un ordre ne peut pas être payé deux fois.</li>
+    <li>Chaque mouvement d'argent est enregistré dans un grand livre en partie double.</li>
+  </ul>
+</section>
+
+<section class="wrap band">
+  <div class="notice" role="note" aria-labelledby="never">
+    <h2 id="never">FakoPay ne vous demandera jamais</h2>
+    <ul>
+      <li>votre phrase de récupération (seed phrase) ou vos clés privées&nbsp;;</li>
+      <li>votre mot de passe&nbsp;;</li>
+      <li>votre code PIN Mobile Money.</li>
+    </ul>
+    <p>Si quelqu'un vous les demande au nom de FakoPay, c'est une arnaque. Signalez-le à <a href="mailto:support@fakopay.com">support@fakopay.com</a>.</p>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site">
+    <div class="wrap foot">
+      <div>
+        <p class="slogan">Un portefeuille. Toutes les devises. Sans frontières.</p>
+        <p>FakoPay est en développement. Aucun service FakoPay n'est encore disponible.</p>
+        <p><a href="mailto:support@fakopay.com">support@fakopay.com</a></p>
+      </div>
+      <nav aria-label="Pied de page"><ul><li><a href="/fr/comment-ca-marche/">Fonctionnement</a></li><li><a href="/fr/frais/">Frais</a></li><li><a href="/fr/securite/">Sécurité</a></li><li><a href="/fr/faq/">FAQ</a></li><li><a href="/fr/contact/">Contact</a></li><li><a href="/fr/conditions/">Conditions d'utilisation</a></li><li><a href="/fr/confidentialite/">Confidentialité</a></li></ul></nav>
+    </div>
+    <div class="wrap fine">
+      <p>Copyright 2026 FaiGroup. FakoPay est un projet FaiGroup.</p>
+      <p>Ce site n'utilise ni cookies ni outil de suivi.</p>
+    </div>
+  </footer>
+</body>
+</html>

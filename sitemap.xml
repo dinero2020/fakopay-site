@@ -2,12 +2,82 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://fakopay.com/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/"/>
   </url>
   <url>
     <loc>https://fakopay.com/fr/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/how-it-works/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/comment-ca-marche/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/fr/comment-ca-marche/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/comment-ca-marche/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/fees/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/fees/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/frais/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/fr/frais/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/fees/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/frais/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/security/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/security/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/securite/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/fr/securite/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/security/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/securite/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/faq/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/fr/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/faq/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/contact/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/fr/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/contact/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/conditions/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/fr/conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/terms/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/conditions/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/confidentialite/"/>
+  </url>
+  <url>
+    <loc>https://fakopay.com/fr/confidentialite/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fakopay.com/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/confidentialite/"/>
   </url>
 </urlset>
