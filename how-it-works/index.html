@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How FakoPay works - FakoPay</title>
-  <meta name="description" content="The steps of Instant Sell (crypto to Mobile Money) and Instant Buy (Mobile Money to crypto) in the FakoPay app, coming soon in Cameroon.">
+  <meta name="description" content="How the FakoPay app works: the self-custody wallet without an account, FakoPay Connect, and Instant Sell and Buy with Mobile Money in Cameroon. Coming soon.">
   <!-- Not indexed until the owner says the site is ready: then remove this tag and the X-Robots-Tag header in .htaccess. -->
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://fakopay.com/how-it-works/">
   <link rel="alternate" hreflang="en" href="https://fakopay.com/how-it-works/">
   <link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/comment-ca-marche/">
   <link rel="alternate" hreflang="x-default" href="https://fakopay.com/how-it-works/">
-  <meta name="theme-color" content="#380626">
+  <meta name="theme-color" content="#062F40">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="/assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -20,7 +20,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FakoPay">
   <meta property="og:title" content="How FakoPay works - FakoPay">
-  <meta property="og:description" content="The steps of Instant Sell (crypto to Mobile Money) and Instant Buy (Mobile Money to crypto) in the FakoPay app, coming soon in Cameroon.">
+  <meta property="og:description" content="How the FakoPay app works: the self-custody wallet without an account, FakoPay Connect, and Instant Sell and Buy with Mobile Money in Cameroon. Coming soon.">
   <meta property="og:url" content="https://fakopay.com/how-it-works/">
   <meta property="og:image" content="https://fakopay.com/assets/og-image.png">
   <meta property="og:locale" content="en_GB">
@@ -32,7 +32,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site">
     <div class="wrap bar-row">
-      <a class="logo" href="/" aria-label="FakoPay home"><img src="/assets/fakopay-logo.webp" alt="FakoPay" width="156" height="52"></a>
+      <a class="logo" href="/" aria-label="FakoPay home"><img src="/assets/fakopay-logo.svg" alt="FakoPay" width="202" height="52"></a>
       <nav class="main-nav" aria-label="Main"><ul class=""><li><a href="/how-it-works/" aria-current="page">How it works</a></li><li><a href="/fees/">Fees</a></li><li><a href="/security/">Security</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
       <nav class="lang" aria-label="Language"><a href="/how-it-works/" hreflang="en" lang="en" aria-current="true">EN<span class="sr"> English</span></a><a href="/fr/comment-ca-marche/" hreflang="fr" lang="fr">FR<span class="sr"> Français</span></a></nav>
       <details class="menu">
@@ -47,7 +47,22 @@
 <section class="page-head wrap">
   <span class="badge">Coming soon</span>
   <h1>How it works</h1>
-  <p class="lead">Two flows in one app. You need a FakoPay account and a verified identity to use either.</p>
+  <p class="lead">Start with the wallet, no account needed. Add a verified FakoPay Account when you want to buy or sell with Mobile Money.</p>
+</section>
+
+<section class="wrap band" aria-labelledby="wallet">
+  <h2 id="wallet">The wallet: no account needed</h2>
+  <ol class="steps">
+    <li><h3>Create or import</h3><p>Create a new wallet and write down its 12-word recovery phrase on paper, or import a wallet you already have (recovery phrase or private key). You can also follow an address you hold elsewhere as a watch-only wallet.</p></li>
+    <li><h3>Protect it</h3><p>Set a 6-digit PIN. The app locks itself after the time you choose, and asks for the PIN before it shows a recovery phrase.</p></li>
+    <li><h3>Receive</h3><p>Each network has its own receiving address and QR code. Sending and swaps are being built next.</p></li>
+  </ol>
+  <p class="muted">Only your recovery phrase can restore a wallet. FakoPay never has it and cannot recover it for you.</p>
+</section>
+
+<section class="wrap band" aria-labelledby="connect">
+  <h2 id="connect">FakoPay Connect: link a wallet to your account</h2>
+  <p>To use a wallet with your FakoPay Account, your phone signs a short one-time message that says what it is for. FakoPay checks the signature against the wallet address. The message proves ownership only: it cannot authorize a transfer, an approval or any spending. You can unlink a wallet at any time; it stays yours.</p>
 </section>
 
 <section class="wrap band" aria-labelledby="sell">

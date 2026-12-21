@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Fonctionnement de FakoPay - FakoPay</title>
-  <meta name="description" content="Les étapes de la vente instantanée (cryptos vers Mobile Money) et de l'achat instantané (Mobile Money vers cryptos) dans l'application FakoPay, bientôt disponible au Cameroun.">
+  <meta name="description" content="Le fonctionnement de l'application FakoPay : le portefeuille sans compte, FakoPay Connect, et la vente et l'achat instantanés avec Mobile Money au Cameroun. Bientôt disponible.">
   <!-- Not indexed until the owner says the site is ready: then remove this tag and the X-Robots-Tag header in .htaccess. -->
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://fakopay.com/fr/comment-ca-marche/">
   <link rel="alternate" hreflang="en" href="https://fakopay.com/how-it-works/">
   <link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/comment-ca-marche/">
   <link rel="alternate" hreflang="x-default" href="https://fakopay.com/how-it-works/">
-  <meta name="theme-color" content="#380626">
+  <meta name="theme-color" content="#062F40">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="/assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -20,7 +20,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FakoPay">
   <meta property="og:title" content="Fonctionnement de FakoPay - FakoPay">
-  <meta property="og:description" content="Les étapes de la vente instantanée (cryptos vers Mobile Money) et de l'achat instantané (Mobile Money vers cryptos) dans l'application FakoPay, bientôt disponible au Cameroun.">
+  <meta property="og:description" content="Le fonctionnement de l'application FakoPay : le portefeuille sans compte, FakoPay Connect, et la vente et l'achat instantanés avec Mobile Money au Cameroun. Bientôt disponible.">
   <meta property="og:url" content="https://fakopay.com/fr/comment-ca-marche/">
   <meta property="og:image" content="https://fakopay.com/assets/og-image.png">
   <meta property="og:locale" content="fr_FR">
@@ -32,7 +32,7 @@
   <a class="skip" href="#main">Aller au contenu</a>
   <header class="site">
     <div class="wrap bar-row">
-      <a class="logo" href="/fr/" aria-label="Accueil FakoPay"><img src="/assets/fakopay-logo.webp" alt="FakoPay" width="156" height="52"></a>
+      <a class="logo" href="/fr/" aria-label="Accueil FakoPay"><img src="/assets/fakopay-logo.svg" alt="FakoPay" width="202" height="52"></a>
       <nav class="main-nav" aria-label="Principal"><ul class=""><li><a href="/fr/comment-ca-marche/" aria-current="page">Fonctionnement</a></li><li><a href="/fr/frais/">Frais</a></li><li><a href="/fr/securite/">Sécurité</a></li><li><a href="/fr/faq/">FAQ</a></li><li><a href="/fr/contact/">Contact</a></li></ul></nav>
       <nav class="lang" aria-label="Langue"><a href="/how-it-works/" hreflang="en" lang="en">EN<span class="sr"> English</span></a><a href="/fr/comment-ca-marche/" hreflang="fr" lang="fr" aria-current="true">FR<span class="sr"> Français</span></a></nav>
       <details class="menu">
@@ -47,7 +47,22 @@
 <section class="page-head wrap">
   <span class="badge">Bientôt disponible</span>
   <h1>Fonctionnement</h1>
-  <p class="lead">Deux parcours dans une seule application. Il faut un compte FakoPay et une identité vérifiée pour utiliser l'un ou l'autre.</p>
+  <p class="lead">Commencez par le portefeuille, sans compte. Ajoutez un compte FakoPay vérifié quand vous voulez acheter ou vendre avec Mobile Money.</p>
+</section>
+
+<section class="wrap band" aria-labelledby="wallet">
+  <h2 id="wallet">Le portefeuille&nbsp;: sans compte</h2>
+  <ol class="steps">
+    <li><h3>Créez ou importez</h3><p>Créez un portefeuille et notez sur papier sa phrase de récupération de 12 mots, ou importez un portefeuille existant (phrase de récupération ou clé privée). Vous pouvez aussi suivre en lecture seule une adresse détenue ailleurs.</p></li>
+    <li><h3>Protégez-le</h3><p>Choisissez un code PIN à 6 chiffres. L'application se verrouille après le délai choisi et demande le code avant d'afficher une phrase de récupération.</p></li>
+    <li><h3>Recevez</h3><p>Chaque réseau a son adresse de réception et son QR code. L'envoi et les échanges arrivent ensuite.</p></li>
+  </ol>
+  <p class="muted">Seule votre phrase de récupération peut restaurer un portefeuille. FakoPay ne l'a jamais et ne peut pas la récupérer pour vous.</p>
+</section>
+
+<section class="wrap band" aria-labelledby="connect">
+  <h2 id="connect">FakoPay Connect&nbsp;: lier un portefeuille à votre compte</h2>
+  <p>Pour utiliser un portefeuille avec votre compte FakoPay, votre téléphone signe un court message à usage unique qui indique son objet. FakoPay vérifie la signature avec l'adresse du portefeuille. Le message prouve seulement que vous en êtes propriétaire&nbsp;: il ne peut autoriser ni transfert, ni approbation, ni dépense. Vous pouvez retirer le lien à tout moment&nbsp;; le portefeuille reste à vous.</p>
 </section>
 
 <section class="wrap band" aria-labelledby="sell">

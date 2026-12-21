@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Sécurité - FakoPay</title>
-  <meta name="description" content="Comment FakoPay est conçu pour protéger ses clients : vérification d'identité, contrôle des adresses, confirmation du réseau, reçus et contrôles internes.">
+  <meta name="description" content="Comment FakoPay est conçu pour protéger ses clients : clés gardées sur votre téléphone, code PIN et verrouillage, liaison signée des portefeuilles, contrôle des adresses, vérification d'identité pour Mobile Money et contrôles internes.">
   <!-- Not indexed until the owner says the site is ready: then remove this tag and the X-Robots-Tag header in .htaccess. -->
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://fakopay.com/fr/securite/">
   <link rel="alternate" hreflang="en" href="https://fakopay.com/security/">
   <link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/securite/">
   <link rel="alternate" hreflang="x-default" href="https://fakopay.com/security/">
-  <meta name="theme-color" content="#380626">
+  <meta name="theme-color" content="#062F40">
   <meta name="color-scheme" content="light">
   <link rel="icon" href="/assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
@@ -20,7 +20,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FakoPay">
   <meta property="og:title" content="Sécurité - FakoPay">
-  <meta property="og:description" content="Comment FakoPay est conçu pour protéger ses clients : vérification d'identité, contrôle des adresses, confirmation du réseau, reçus et contrôles internes.">
+  <meta property="og:description" content="Comment FakoPay est conçu pour protéger ses clients : clés gardées sur votre téléphone, code PIN et verrouillage, liaison signée des portefeuilles, contrôle des adresses, vérification d'identité pour Mobile Money et contrôles internes.">
   <meta property="og:url" content="https://fakopay.com/fr/securite/">
   <meta property="og:image" content="https://fakopay.com/assets/og-image.png">
   <meta property="og:locale" content="fr_FR">
@@ -32,7 +32,7 @@
   <a class="skip" href="#main">Aller au contenu</a>
   <header class="site">
     <div class="wrap bar-row">
-      <a class="logo" href="/fr/" aria-label="Accueil FakoPay"><img src="/assets/fakopay-logo.webp" alt="FakoPay" width="156" height="52"></a>
+      <a class="logo" href="/fr/" aria-label="Accueil FakoPay"><img src="/assets/fakopay-logo.svg" alt="FakoPay" width="202" height="52"></a>
       <nav class="main-nav" aria-label="Principal"><ul class=""><li><a href="/fr/comment-ca-marche/">Fonctionnement</a></li><li><a href="/fr/frais/">Frais</a></li><li><a href="/fr/securite/" aria-current="page">Sécurité</a></li><li><a href="/fr/faq/">FAQ</a></li><li><a href="/fr/contact/">Contact</a></li></ul></nav>
       <nav class="lang" aria-label="Langue"><a href="/security/" hreflang="en" lang="en">EN<span class="sr"> English</span></a><a href="/fr/securite/" hreflang="fr" lang="fr" aria-current="true">FR<span class="sr"> Français</span></a></nav>
       <details class="menu">
@@ -49,8 +49,18 @@
   <p class="lead">Passer des cryptos au Mobile Money laisse peu de place à l'erreur. Ces protections sont intégrées à FakoPay dès le départ.</p>
 </section>
 
+<section class="wrap band" aria-labelledby="wallet">
+  <h2 id="wallet">Votre portefeuille</h2>
+  <div class="grid two">
+    <article class="card"><h3>Des clés sur votre téléphone uniquement</h3><p>Les phrases de récupération et les clés privées sont créées sur votre téléphone et gardées dans son stockage sécurisé. Elles ne sont jamais envoyées à FakoPay, ni aux outils de mesure, ni aux rapports d'erreur. Le personnel FakoPay ne peut pas les voir.</p></article>
+    <article class="card"><h3>Code PIN et verrouillage</h3><p>Un code PIN à 6 chiffres verrouille l'application après le délai choisi. Les codes incorrects déclenchent un temps d'attente. Les captures d'écran sont bloquées sur les écrans qui affichent une phrase ou une clé.</p></article>
+    <article class="card"><h3>Uniquement des liaisons signées</h3><p>FakoPay Connect demande à votre téléphone de signer un message texte à usage unique qui indique qu'il prouve seulement la propriété. L'application signe des messages de liaison, jamais un transfert ni une approbation pour FakoPay.</p></article>
+    <article class="card"><h3>Pas de récupération par FakoPay</h3><p>Sans sa phrase de récupération, un portefeuille perdu ne peut pas être restauré, ni par vous ni par nous. Notez la phrase sur papier et gardez-la en lieu sûr.</p></article>
+  </div>
+</section>
+
 <section class="wrap band" aria-labelledby="you">
-  <h2 id="you">Protéger votre ordre</h2>
+  <h2 id="you">Protéger vos ordres Mobile Money</h2>
   <div class="grid two">
     <article class="card"><h3>Vérification d'identité</h3><p>Chaque client effectue une vérification d'identité (pièce d'identité, selfie et détection du vivant) auprès d'un prestataire spécialisé avant d'utiliser la vente ou l'achat instantané. Les prestataires de paiement l'exigent, et cela empêche d'autres personnes d'utiliser votre nom.</p></article>
     <article class="card"><h3>Contrôle des adresses</h3><p>Une adresse de réception doit correspondre au réseau choisi. Quand le réseau a une somme de contrôle (Ethereum et autres réseaux EVM, Tron, Bitcoin, XRP), elle est vérifiée&nbsp;: une adresse mal saisie est refusée avant tout envoi.</p></article>
