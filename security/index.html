@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Security - FakoPay</title>
-  <meta name="description" content="How FakoPay is being built to protect customers: keys that stay on your phone, PIN and app lock, signed wallet linking, address checks, identity checks for Mobile Money and staff controls.">
+  <title>FakoPay security</title>
+  <meta name="description" content="Your keys stay on your phone. FakoPay never asks for your recovery phrase.">
   <!-- Not indexed until the owner says the site is ready: then remove this tag and the X-Robots-Tag header in .htaccess. -->
   <meta name="robots" content="noindex">
   <link rel="canonical" href="https://fakopay.com/security/">
@@ -19,14 +19,14 @@
   <link rel="manifest" href="/site.webmanifest">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FakoPay">
-  <meta property="og:title" content="Security - FakoPay">
-  <meta property="og:description" content="How FakoPay is being built to protect customers: keys that stay on your phone, PIN and app lock, signed wallet linking, address checks, identity checks for Mobile Money and staff controls.">
+  <meta property="og:title" content="FakoPay security">
+  <meta property="og:description" content="Your keys stay on your phone. FakoPay never asks for your recovery phrase.">
   <meta property="og:url" content="https://fakopay.com/security/">
   <meta property="og:image" content="https://fakopay.com/assets/og-image.png">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/site.css?v=4">
+  <link rel="stylesheet" href="/assets/site.css?v=5">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -35,78 +35,28 @@
       <a class="logo" href="/" aria-label="FakoPay home"><img src="/assets/fakopay-logo.svg" alt="FakoPay" width="202" height="52"></a>
       <nav class="main-nav" aria-label="Main"><ul class=""><li><a href="/how-it-works/">How it works</a></li><li><a href="/fees/">Fees</a></li><li><a href="/security/" aria-current="page">Security</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
       <nav class="lang" aria-label="Language"><a href="/security/" hreflang="en" lang="en" aria-current="true">EN<span class="sr"> English</span></a><a href="/fr/securite/" hreflang="fr" lang="fr">FR<span class="sr"> Français</span></a></nav>
-      <details class="menu">
-        <summary>Menu</summary>
-        <nav aria-label="Main"><ul class=""><li><a href="/how-it-works/">How it works</a></li><li><a href="/fees/">Fees</a></li><li><a href="/security/" aria-current="page">Security</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
-      </details>
     </div>
   </header>
 
   <main id="main">
-
-<section class="page-head wrap">
-  <h1>Security</h1>
-  <p class="lead">Moving money between crypto and Mobile Money leaves little room for mistakes. These protections are built into FakoPay from the start.</p>
+<section class="wrap">
+<h1>Security</h1>
+<p>Your recovery phrase and keys stay on your phone. FakoPay never sees them.</p>
+<p>A PIN locks the app.</p>
+<p>Addresses are checked before anything is sent.</p>
+<p>Without your recovery phrase, nobody can restore your wallet. Keep it on paper.</p>
+<h2>Scams</h2>
+<p>FakoPay never asks for your recovery phrase, password or Mobile Money PIN. Report anyone who does to <a href="mailto:support@fakopay.com">support@fakopay.com</a>.</p>
 </section>
-
-<section class="wrap band" aria-labelledby="wallet">
-  <h2 id="wallet">Your wallet</h2>
-  <div class="grid two">
-    <article class="card"><h3>Keys on your phone only</h3><p>Recovery phrases and private keys are created on your phone and kept in its secure storage. They are never sent to FakoPay, to analytics or to crash reports. FakoPay staff cannot see them.</p></article>
-    <article class="card"><h3>PIN and app lock</h3><p>A 6-digit PIN locks the app after the time you choose. Wrong PINs start a waiting time. Screenshots are blocked on screens that show a phrase or key.</p></article>
-    <article class="card"><h3>Signed linking only</h3><p>FakoPay Connect asks your phone to sign a one-time text message that says it proves ownership only. The app signs messages for linking, never a transfer or an approval on FakoPay's behalf.</p></article>
-    <article class="card"><h3>No recovery by FakoPay</h3><p>Without its recovery phrase, a lost wallet cannot be restored, by you or by us. Write the phrase on paper and keep it safe.</p></article>
-  </div>
-</section>
-
-<section class="wrap band" aria-labelledby="you">
-  <h2 id="you">Protecting your Mobile Money orders</h2>
-  <div class="grid two">
-    <article class="card"><h3>Identity checks</h3><p>Each customer completes an identity check (ID document, selfie and liveness) with a specialist verification provider before using Instant Sell or Instant Buy. Payment providers require it, and it keeps other people from using your name.</p></article>
-    <article class="card"><h3>Address and checksum checks</h3><p>A receiving wallet address must match the chosen network. Where the network has a checksum (Ethereum and other EVM chains, Tron, Bitcoin, XRP), it is verified, so a mistyped address is refused before any crypto is sent.</p></article>
-    <article class="card"><h3>Network confirmation</h3><p>You confirm the crypto and network before every order, and the deposit screen repeats it. Sending on another network can lose the funds, so we make it hard to get wrong.</p></article>
-    <article class="card"><h3>Recipient confirmation</h3><p>For a sale you confirm the Mobile Money number and the account holder's name before you send anything.</p></article>
-    <article class="card"><h3>Exact amounts</h3><p>The amount you pay must match your quote. If a provider tries to change it, the order is refused rather than charged differently.</p></article>
-    <article class="card"><h3>Receipts</h3><p>Every completed order has a receipt with its reference and a SHA-256 fingerprint, so you can show it was not changed.</p></article>
-  </div>
-</section>
-
-<section class="wrap band" aria-labelledby="inside">
-  <h2 id="inside">Inside FakoPay</h2>
-  <ul class="ticks">
-    <li>Sensitive changes, such as a treasury address, need a second staff member to approve them.</li>
-    <li>Staff actions are written to an audit log, and staff accounts are kept apart from customer accounts.</li>
-    <li>Each payment event is processed once only, so an order cannot be paid out twice.</li>
-    <li>Every movement of money is recorded in a double-entry ledger.</li>
-  </ul>
-</section>
-
-<section class="wrap band">
-  <div class="notice" role="note" aria-labelledby="never">
-    <h2 id="never">FakoPay will never ask for</h2>
-    <ul>
-      <li>your wallet recovery phrase (seed phrase) or private keys;</li>
-      <li>your password;</li>
-      <li>your Mobile Money PIN.</li>
-    </ul>
-    <p>If someone asks you for these in FakoPay's name, it is a scam. Tell us at <a href="mailto:support@fakopay.com">support@fakopay.com</a>.</p>
-  </div>
-</section>
-
   </main>
 
   <footer class="site">
-    <div class="wrap foot">
-      <div>
-        <p class="slogan">One Wallet. Every Currency. No Borders.</p>
-        <p>FakoPay is in development. No FakoPay service is available yet.</p>
-        <p><a href="mailto:support@fakopay.com">support@fakopay.com</a></p>
-      </div>
+    <div class="wrap">
+      <p>One Wallet. Every Currency. No Borders.</p>
+      <p>Coming soon. No service is open yet.</p>
+      <p><a href="mailto:support@fakopay.com">support@fakopay.com</a></p>
       <nav aria-label="Footer"><ul><li><a href="/how-it-works/">How it works</a></li><li><a href="/fees/">Fees</a></li><li><a href="/security/">Security</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/privacy/">Privacy</a></li></ul></nav>
-    </div>
-    <div class="wrap fine">
-      <p>Copyright 2026 FaiGroup. FakoPay is a FaiGroup project.</p>
-      <p>This site uses no cookies and no tracking.</p>
+      <p>Copyright 2026 FaiGroup. No cookies. No tracking.</p>
     </div>
   </footer>
 </body>
