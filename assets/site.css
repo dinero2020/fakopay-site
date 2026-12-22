@@ -40,6 +40,14 @@ header.site { padding: 1rem 0; }
 .btn { display: inline-flex; align-items: center; min-height: 48px; padding: .6rem 1.3rem; background: var(--teal); color: #FFFFFF; font-weight: 700; text-decoration: none; }
 .btn:hover { background: var(--teal-dark); color: #FFFFFF; }
 
+/* Waitlist form. The input keeps a plain border so it can be found and used (accessibility). */
+.waitlist { margin: .5rem 0 1rem; }
+.waitlist label { display: block; font-weight: 700; margin-bottom: .3rem; }
+.wl-row { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: .6rem; }
+.wl-row input { flex: 1 1 240px; min-height: 48px; padding: .5rem .8rem; font: inherit; color: var(--navy); background: #FFFFFF; border: 2px solid var(--muted); border-radius: 0; }
+.wl-row .btn { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
 /* FAQ */
 .faq details { margin: 0 0 .8rem; }
 .faq summary { cursor: pointer; font-weight: 700; min-height: 44px; display: list-item; }

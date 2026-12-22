@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /_src/
 
 Sitemap: https://fakopay.com/sitemap.xml
