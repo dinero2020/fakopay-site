@@ -45,6 +45,12 @@ header.site { padding: 1rem 0; }
 .faq summary { cursor: pointer; font-weight: 700; min-height: 44px; display: list-item; }
 .faq details p { margin: .3rem 0 0; }
 
+/* App screenshots */
+.screens { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 1rem 0; }
+.screens figure { margin: 0; }
+.screens img { display: block; width: 100%; height: auto; border: 1px solid #D5E3E8; }
+.screens figcaption { margin-top: .5rem; font-size: .95rem; }
+
 /* Footer */
 footer.site { margin-top: 3rem; padding: 2rem 0; color: var(--muted); font-size: .95rem; }
 footer.site a { color: var(--muted); }
@@ -58,5 +64,6 @@ footer ul { margin-top: 1rem; }
   body { font-size: 17px; }
   .logo img { height: 38px; }
   .main-nav { width: 100%; }
+  .screens { grid-template-columns: 1fr; max-width: 300px; }
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
