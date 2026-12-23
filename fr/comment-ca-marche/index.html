@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Comment marche FakoPay</title>
-  <meta name="description" content="Comment fonctionneront le portefeuille FakoPay, la vente et l'achat, en quelques lignes.">
+  <meta name="description" content="Comment fonctionnent le portefeuille FakoPay, l'envoi, l'échange et la connexion aux sites, en quelques lignes.">
   <link rel="canonical" href="https://fakopay.com/fr/comment-ca-marche/">
   <link rel="alternate" hreflang="en" href="https://fakopay.com/how-it-works/">
   <link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/comment-ca-marche/">
@@ -18,20 +18,20 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FakoPay">
   <meta property="og:title" content="Comment marche FakoPay">
-  <meta property="og:description" content="Comment fonctionneront le portefeuille FakoPay, la vente et l'achat, en quelques lignes.">
+  <meta property="og:description" content="Comment fonctionnent le portefeuille FakoPay, l'envoi, l'échange et la connexion aux sites, en quelques lignes.">
   <meta property="og:url" content="https://fakopay.com/fr/comment-ca-marche/">
   <meta property="og:image" content="https://fakopay.com/assets/og-image.png">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_GB">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/site.css?v=7">
+  <link rel="stylesheet" href="/assets/site.css?v=8">
 </head>
 <body>
   <a class="skip" href="#main">Aller au contenu</a>
   <header class="site">
     <div class="wrap bar-row">
       <a class="logo" href="/fr/" aria-label="Accueil FakoPay"><img src="/assets/fakopay-logo.svg" alt="FakoPay" width="202" height="52"></a>
-      <nav class="main-nav" aria-label="Principal"><ul class=""><li><a href="/fr/comment-ca-marche/" aria-current="page">Comment ça marche</a></li><li><a href="/fr/frais/">Frais</a></li><li><a href="/fr/securite/">Sécurité</a></li><li><a href="/fr/faq/">FAQ</a></li><li><a href="/fr/contact/">Contact</a></li></ul></nav>
+      <nav class="main-nav" aria-label="Principal"><ul class=""><li><a href="/fr/comment-ca-marche/" aria-current="page">Comment ça marche</a></li><li><a href="/fr/frais/">Frais</a></li><li><a href="/fr/securite/">Sécurité</a></li><li><a href="/fr/faq/">FAQ</a></li><li><a href="/fr/contact/">Contact</a></li><li><a class="nav-open" href="https://wallet.fakopay.com/">Ouvrir le portefeuille</a></li></ul></nav>
       <nav class="lang" aria-label="Langue"><a href="/how-it-works/" hreflang="en" lang="en">EN<span class="sr"> English</span></a><a href="/fr/comment-ca-marche/" hreflang="fr" lang="fr" aria-current="true">FR<span class="sr"> Français</span></a></nav>
     </div>
   </header>
@@ -39,30 +39,29 @@
   <main id="main">
 <section class="wrap">
 <h1>Comment ça marche</h1>
+<p><a class="btn" href="https://wallet.fakopay.com/">Ouvrir le portefeuille</a></p>
 <h2>Portefeuille</h2>
-<p>Vous créerez un portefeuille et noterez les 12 mots sur papier. Vous choisirez un code.</p>
-<p>Vous pourrez utiliser neuf réseaux. Tron, BNB Smart Chain, Ethereum, Base, Polygon, Arbitrum, Optimism, Solana et Bitcoin.</p>
+<p>Créez un portefeuille et notez les 12 mots sur papier. Ou importez un portefeuille que vous avez déjà.</p>
+<p>Dans le navigateur, un mot de passe verrouille le portefeuille. Vous seul le connaissez.</p>
+<p>Utilisez neuf réseaux. Tron, BNB Smart Chain, Ethereum, Base, Polygon, Arbitrum, Optimism, Solana et Bitcoin.</p>
 <h2>Envoyer</h2>
-<p>Vous pourrez envoyer vers toute adresse. L'application vérifiera l'adresse et affichera d'abord les frais de réseau.</p>
+<p>Envoyez vers toute adresse. Le portefeuille vérifie l'adresse et affiche d'abord les frais de réseau.</p>
 <h2>Échanger</h2>
-<p>Vous pourrez échanger une crypto contre une autre. Vous pourrez aussi la recevoir sur un autre réseau, par exemple en USDT sur Tron.</p>
+<p>Échangez une crypto contre une autre. Vous pouvez aussi la recevoir sur un autre réseau, par exemple en USDT sur Tron.</p>
 <h2>Connecter</h2>
-<p>Vous pourrez vous connecter aux sites crypto avec WalletConnect. Vous validerez chaque demande.</p>
-<h2>Vendre</h2>
-<p>La vente ouvrira plus tard. Vous demanderez un devis, enverrez le montant exact et recevrez des XAF sur Mobile Money.</p>
-<h2>Acheter</h2>
-<p>L'achat ouvrira plus tard. Vous demanderez un devis, validerez le paiement Mobile Money et recevrez les cryptos dans votre portefeuille.</p>
-<h2>Compte</h2>
+<p>Connectez vous aux sites crypto avec WalletConnect. Vous validez chaque demande.</p>
+<h2>Vendre et acheter</h2>
+<p>La vente et l'achat avec Mobile Money ouvriront plus tard. Vous aurez d'abord un devis, puis recevrez des XAF sur Mobile Money ou des cryptos dans votre portefeuille.</p>
 <p>Acheter et vendre demanderont un compte vérifié. Le portefeuille non.</p>
-<h2 id="waitlist">Rejoindre la liste d'attente</h2>
-<form class="waitlist" action="/waitlist.php" method="post" aria-labelledby="waitlist"><input type="hidden" name="lang" value="fr"><div class="hp" aria-hidden="true"><label for="website-how">Website</label><input id="website-how" name="website" type="text" tabindex="-1" autocomplete="off"></div><label for="email-how">Votre adresse email</label><div class="wl-row"><input id="email-how" name="email" type="email" required maxlength="254" autocomplete="email" inputmode="email"><button class="btn" type="submit">M'inscrire</button></div><p class="muted">Nous utilisons votre adresse uniquement pour vous prévenir du lancement de FakoPay. <a href="/fr/confidentialite/">Confidentialité</a></p></form>
+<h2 id="waitlist">Nouvelles Mobile Money</h2>
+<form class="waitlist" action="/waitlist.php" method="post" aria-labelledby="waitlist"><input type="hidden" name="lang" value="fr"><div class="hp" aria-hidden="true"><label for="website-how">Website</label><input id="website-how" name="website" type="text" tabindex="-1" autocomplete="off"></div><label for="email-how">Votre adresse email</label><div class="wl-row"><input id="email-how" name="email" type="email" required maxlength="254" autocomplete="email" inputmode="email"><button class="btn" type="submit">M'inscrire</button></div><p class="muted">Nous utilisons votre adresse uniquement pour vous prévenir de l'ouverture de l'achat et de la vente. <a href="/fr/confidentialite/">Confidentialité</a></p></form>
 </section>
   </main>
 
   <footer class="site">
     <div class="wrap">
       <p>Un portefeuille. Toutes les devises. Sans frontières.</p>
-      <p>Bientôt disponible. Aucun service n'est encore ouvert.</p>
+      <p>Le portefeuille est ouvert. L'achat et la vente avec Mobile Money ouvriront plus tard.</p>
       <p><a href="mailto:support@fakopay.com">support@fakopay.com</a></p>
       <nav aria-label="Pied de page"><ul><li><a href="/fr/comment-ca-marche/">Comment ça marche</a></li><li><a href="/fr/frais/">Frais</a></li><li><a href="/fr/securite/">Sécurité</a></li><li><a href="/fr/faq/">FAQ</a></li><li><a href="/fr/contact/">Contact</a></li><li><a href="/fr/conditions/">Conditions</a></li><li><a href="/fr/confidentialite/">Confidentialité</a></li></ul></nav>
       <p>Copyright 2026 FaiGroup. Ni cookies. Ni suivi.</p>

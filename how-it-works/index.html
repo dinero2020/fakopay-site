@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>How FakoPay works</title>
-  <meta name="description" content="How the FakoPay wallet, sending, swaps, Instant Sell and Instant Buy will work, in a few lines.">
+  <meta name="description" content="How the FakoPay wallet, sending, swaps and connecting to sites work, in a few lines.">
   <link rel="canonical" href="https://fakopay.com/how-it-works/">
   <link rel="alternate" hreflang="en" href="https://fakopay.com/how-it-works/">
   <link rel="alternate" hreflang="fr" href="https://fakopay.com/fr/comment-ca-marche/">
@@ -18,20 +18,20 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="FakoPay">
   <meta property="og:title" content="How FakoPay works">
-  <meta property="og:description" content="How the FakoPay wallet, sending, swaps, Instant Sell and Instant Buy will work, in a few lines.">
+  <meta property="og:description" content="How the FakoPay wallet, sending, swaps and connecting to sites work, in a few lines.">
   <meta property="og:url" content="https://fakopay.com/how-it-works/">
   <meta property="og:image" content="https://fakopay.com/assets/og-image.png">
   <meta property="og:locale" content="en_GB">
   <meta property="og:locale:alternate" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="/assets/site.css?v=7">
+  <link rel="stylesheet" href="/assets/site.css?v=8">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site">
     <div class="wrap bar-row">
       <a class="logo" href="/" aria-label="FakoPay home"><img src="/assets/fakopay-logo.svg" alt="FakoPay" width="202" height="52"></a>
-      <nav class="main-nav" aria-label="Main"><ul class=""><li><a href="/how-it-works/" aria-current="page">How it works</a></li><li><a href="/fees/">Fees</a></li><li><a href="/security/">Security</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+      <nav class="main-nav" aria-label="Main"><ul class=""><li><a href="/how-it-works/" aria-current="page">How it works</a></li><li><a href="/fees/">Fees</a></li><li><a href="/security/">Security</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li><li><a class="nav-open" href="https://wallet.fakopay.com/">Open the wallet</a></li></ul></nav>
       <nav class="lang" aria-label="Language"><a href="/how-it-works/" hreflang="en" lang="en" aria-current="true">EN<span class="sr"> English</span></a><a href="/fr/comment-ca-marche/" hreflang="fr" lang="fr">FR<span class="sr"> Français</span></a></nav>
     </div>
   </header>
@@ -39,30 +39,29 @@
   <main id="main">
 <section class="wrap">
 <h1>How it works</h1>
+<p><a class="btn" href="https://wallet.fakopay.com/">Open the wallet</a></p>
 <h2>Wallet</h2>
-<p>You will create a wallet and write the 12 words on paper. You will set a PIN.</p>
-<p>You will be able to use nine networks. Tron, BNB Smart Chain, Ethereum, Base, Polygon, Arbitrum, Optimism, Solana and Bitcoin.</p>
+<p>Create a wallet and write the 12 words on paper. Or import a wallet you already have.</p>
+<p>In your browser, a password locks the wallet. Only you know it.</p>
+<p>Use nine networks. Tron, BNB Smart Chain, Ethereum, Base, Polygon, Arbitrum, Optimism, Solana and Bitcoin.</p>
 <h2>Send</h2>
-<p>You will be able to send to any address. The app will check the address and show the network fee first.</p>
+<p>Send to any address. The wallet checks the address and shows the network fee first.</p>
 <h2>Swap</h2>
-<p>You will be able to swap one coin for another. You will also be able to receive it on another network, for example USDT on Tron.</p>
+<p>Swap one coin for another. You can also receive it on another network, for example USDT on Tron.</p>
 <h2>Connect</h2>
-<p>You will be able to connect to crypto sites with WalletConnect. You will approve every request.</p>
-<h2>Sell</h2>
-<p>Selling will open later. You will get a quote, send the exact amount and receive XAF on Mobile Money.</p>
-<h2>Buy</h2>
-<p>Buying will open later. You will get a quote, approve the Mobile Money payment and receive crypto in your wallet.</p>
-<h2>Account</h2>
-<p>Buying and selling will need a verified account. The wallet will not.</p>
-<h2 id="waitlist">Join the waitlist</h2>
-<form class="waitlist" action="/waitlist.php" method="post" aria-labelledby="waitlist"><input type="hidden" name="lang" value="en"><div class="hp" aria-hidden="true"><label for="website-how">Website</label><input id="website-how" name="website" type="text" tabindex="-1" autocomplete="off"></div><label for="email-how">Your email</label><div class="wl-row"><input id="email-how" name="email" type="email" required maxlength="254" autocomplete="email" inputmode="email"><button class="btn" type="submit">Join</button></div><p class="muted">We use your email only to tell you when FakoPay launches. <a href="/privacy/">Privacy</a></p></form>
+<p>Connect to crypto sites with WalletConnect. You approve every request.</p>
+<h2>Sell and buy</h2>
+<p>Selling and buying with Mobile Money will open later. You will get a quote first, and receive XAF on Mobile Money or crypto in your wallet.</p>
+<p>Buying and selling will need a verified account. The wallet does not.</p>
+<h2 id="waitlist">Get Mobile Money news</h2>
+<form class="waitlist" action="/waitlist.php" method="post" aria-labelledby="waitlist"><input type="hidden" name="lang" value="en"><div class="hp" aria-hidden="true"><label for="website-how">Website</label><input id="website-how" name="website" type="text" tabindex="-1" autocomplete="off"></div><label for="email-how">Your email</label><div class="wl-row"><input id="email-how" name="email" type="email" required maxlength="254" autocomplete="email" inputmode="email"><button class="btn" type="submit">Join</button></div><p class="muted">We use your email only to tell you when buying and selling open. <a href="/privacy/">Privacy</a></p></form>
 </section>
   </main>
 
   <footer class="site">
     <div class="wrap">
       <p>One Wallet. Every Currency. No Borders.</p>
-      <p>Coming soon. No service is open yet.</p>
+      <p>The wallet is open. Buying and selling with Mobile Money will open later.</p>
       <p><a href="mailto:support@fakopay.com">support@fakopay.com</a></p>
       <nav aria-label="Footer"><ul><li><a href="/how-it-works/">How it works</a></li><li><a href="/fees/">Fees</a></li><li><a href="/security/">Security</a></li><li><a href="/faq/">FAQ</a></li><li><a href="/contact/">Contact</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/privacy/">Privacy</a></li></ul></nav>
       <p>Copyright 2026 FaiGroup. No cookies. No tracking.</p>
